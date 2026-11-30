@@ -25,7 +25,6 @@ YYYY-MM-DD-topic.md
 
 ## 进行中
 
-- [光 RX AFE：电阻反馈 TIA 的输入阻抗与带宽](training/2026-11-30-tia-input-impedance.md) — 等待主问题回答
 
 - [PEX 后 16G 时钟 Buffer 异常：项目面试表达](training/2026-10-05-project-pex-clock-buffer-interview.md) — 等待主问题回答
 - [CDR 定点量化：小增量与状态保持](training/2026-10-03-cdr-fixed-point-quantization.md) — 等待主问题回答
@@ -51,6 +50,8 @@ YYYY-MM-DD-topic.md
 11. [AFE 基础：源极退化与增益鲁棒性](training/2026-11-23-afe-source-degeneration.md) — 主问题 9.2/10，追问 9/10
 
 12. [电 RX AFE：源极退化 CTLE 的零极点与补偿](training/2026-11-25-ctle-peaking.md) — 主问题 8.8/10，追问 9.5/10
+
+13. [光 RX AFE：电阻反馈 TIA 的输入阻抗与带宽](training/2026-11-30-tia-input-impedance.md) — 已答主问题 8.75/10（第三问经讲解），追问 4.5/10，动态反馈待巩固
 
 ## 已归档训练
 
