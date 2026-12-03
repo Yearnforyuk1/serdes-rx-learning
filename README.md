@@ -25,7 +25,6 @@ YYYY-MM-DD-topic.md
 
 ## 进行中
 
-- [光 RX AFE：TIA 有限开环带宽与闭环频率响应](training/2026-12-03-tia-finite-bandwidth.md) — 补发 12 月 2 日练习，等待主问题回答
 
 
 - [PEX 后 16G 时钟 Buffer 异常：项目面试表达](training/2026-10-05-project-pex-clock-buffer-interview.md) — 等待主问题回答
@@ -54,6 +53,8 @@ YYYY-MM-DD-topic.md
 12. [电 RX AFE：源极退化 CTLE 的零极点与补偿](training/2026-11-25-ctle-peaking.md) — 主问题 8.8/10，追问 9.5/10
 
 13. [光 RX AFE：电阻反馈 TIA 的输入阻抗与带宽](training/2026-11-30-tia-input-impedance.md) — 已答主问题 8.75/10（第三问经讲解），追问 4.5/10，动态反馈待巩固
+
+14. [光 RX AFE：TIA 有限开环带宽与闭环频率响应](training/2026-12-03-tia-finite-bandwidth.md) — 主问题 7.33/10，追问 4.75/10，动态反馈与阻尼待巩固
 
 ## 已归档训练
 
