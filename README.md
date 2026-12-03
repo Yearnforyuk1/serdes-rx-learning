@@ -25,6 +25,8 @@ YYYY-MM-DD-topic.md
 
 ## 进行中
 
+- [光 RX AFE：TIA 有限开环带宽与闭环频率响应](training/2026-12-03-tia-finite-bandwidth.md) — 补发 12 月 2 日练习，等待主问题回答
+
 
 - [PEX 后 16G 时钟 Buffer 异常：项目面试表达](training/2026-10-05-project-pex-clock-buffer-interview.md) — 等待主问题回答
 - [CDR 定点量化：小增量与状态保持](training/2026-10-03-cdr-fixed-point-quantization.md) — 等待主问题回答
