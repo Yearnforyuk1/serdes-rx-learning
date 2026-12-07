@@ -25,7 +25,6 @@ YYYY-MM-DD-topic.md
 
 ## 进行中
 
-- [电 RX AFE：前级增益分配、级联噪声与动态范围](training/2026-12-05-electrical-rx-gain-allocation.md) — 等待主问题回答
 - [PEX 后 16G 时钟 Buffer 异常：项目面试表达](training/2026-10-05-project-pex-clock-buffer-interview.md) — 等待主问题回答
 - [CDR 定点量化：小增量与状态保持](training/2026-10-03-cdr-fixed-point-quantization.md) — 等待主问题回答
 - [CDR 定点量化与饱和](training/2026-10-02-cdr-quantization-saturation.md) — 等待主问题回答
@@ -56,6 +55,8 @@ YYYY-MM-DD-topic.md
 14. [光 RX AFE：TIA 有限开环带宽与闭环频率响应](training/2026-12-03-tia-finite-bandwidth.md) — 主问题 7.33/10，追问 4.75/10，动态反馈与阻尼待巩固
 
 15. [AFE 共性基础：噪声谱密度与等效噪声带宽](training/2026-12-04-afe-noise-bandwidth.md) — 主问题 6.17/10，追问 10/10
+
+16. [电 RX AFE：前级增益分配、级联噪声与动态范围](training/2026-12-05-electrical-rx-gain-allocation.md) — 主问题 9/10，追问 10/10
 
 ## 已归档训练
 
