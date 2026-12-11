@@ -25,6 +25,7 @@ YYYY-MM-DD-topic.md
 
 ## 进行中
 
+- [AFE 共性基础：差分失调与共模](training/2026-12-11-afe-dcoc-cmfb.md) — 等待主问题回答
 - [光 RX AFE：Slicer 回踢尖峰与采样时刻的残差](training/2026-12-09-optical-rx-slicer-kickback.md) — 等待主问题回答
 - [AFE 基础：工艺角与差分对失调](training/2026-12-08-afe-corner-mismatch.md) — 补发 12 月 7 日练习，等待主问题回答
 - [PEX 后 16G 时钟 Buffer 异常：项目面试表达](training/2026-10-05-project-pex-clock-buffer-interview.md) — 等待主问题回答
