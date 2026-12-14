@@ -25,6 +25,7 @@ YYYY-MM-DD-topic.md
 
 ## 进行中
 
+- [电 RX AFE：Pad/ESD 电容与高频输入匹配](training/2026-12-14-electrical-rx-pad-capacitance.md) — 等待主问题回答
 - [AFE 共性基础：电感峰化与增益–带宽约束](training/2026-12-12-afe-shunt-peaking.md) — 等待主问题回答
 - [AFE 共性基础：差分失调与共模](training/2026-12-11-afe-dcoc-cmfb.md) — 等待主问题回答
 - [光 RX AFE：Slicer 回踢尖峰与采样时刻的残差](training/2026-12-09-optical-rx-slicer-kickback.md) — 等待主问题回答
