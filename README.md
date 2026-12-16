@@ -25,6 +25,7 @@ YYYY-MM-DD-topic.md
 
 ## 进行中
 
+- [光 RX AFE：相同 OMA，不同 TIA 过载风险](training/2026-12-16-optical-rx-oma-overload.md) — 等待主问题回答
 - [电 RX AFE：Pad/ESD 电容与高频输入匹配](training/2026-12-14-electrical-rx-pad-capacitance.md) — 等待主问题回答
 - [AFE 共性基础：电感峰化与增益–带宽约束](training/2026-12-12-afe-shunt-peaking.md) — 等待主问题回答
 - [AFE 共性基础：差分失调与共模](training/2026-12-11-afe-dcoc-cmfb.md) — 等待主问题回答
